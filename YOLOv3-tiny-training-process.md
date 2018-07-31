@@ -56,6 +56,7 @@ Once it's trained we need to convert the yolo weights to Keras h5 format to use 
 Reference:
 
 1. https://pjreddie.com/darknet/yolo/
-2. https://medium.com/@manivannan_data/how-to-train-yolov2-to-detect-custom-objects-9010df784f36
+2. https://medium.com/@manivannan_data/how-to-train-yolov3-to-detect-custom-objects-ccbcafeb13d2
+3. https://medium.com/@manivannan_data/how-to-train-yolov2-to-detect-custom-objects-9010df784f36
 
 
